@@ -6,13 +6,11 @@
 *.dylib
 *.test
 *.out
+fileforge-api
 
 # Build output
 /bin/
 /dist/
-
-# Go modules
-go.sum
 
 # IDEs
 .idea/
@@ -24,4 +22,8 @@ go.sum
 
 # Project-specific
 input.heic
+input.jpg
+input.png
+input.webp
 output.jpg
+output.webp
